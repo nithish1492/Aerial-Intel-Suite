@@ -1,0 +1,95 @@
+{
+  "architecture": "mobilenet_v3_small",
+  "device": "cuda",
+  "training_seconds": 163.66,
+  "best_validation_accuracy": 0.9683257918552036,
+  "test_accuracy": 0.9720930232558139,
+  "precision_weighted": 0.9726304909560723,
+  "recall_weighted": 0.9720930232558139,
+  "f1_weighted": 0.9720165725418629,
+  "confusion_matrix": [
+    [
+      120,
+      1
+    ],
+    [
+      5,
+      89
+    ]
+  ],
+  "classification_report": {
+    "bird": {
+      "precision": 0.96,
+      "recall": 0.9917355371900827,
+      "f1-score": 0.975609756097561,
+      "support": 121.0
+    },
+    "drone": {
+      "precision": 0.9888888888888889,
+      "recall": 0.9468085106382979,
+      "f1-score": 0.967391304347826,
+      "support": 94.0
+    },
+    "accuracy": 0.9720930232558139,
+    "macro avg": {
+      "precision": 0.9744444444444444,
+      "recall": 0.9692720239141903,
+      "f1-score": 0.9715005302226936,
+      "support": 215.0
+    },
+    "weighted avg": {
+      "precision": 0.9726304909560723,
+      "recall": 0.9720930232558139,
+      "f1-score": 0.9720165725418629,
+      "support": 215.0
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.16111088582754673,
+      "train_accuracy": 0.9335086401202104,
+      "valid_loss": 0.2496013983586862,
+      "valid_accuracy": 0.9321266968325792
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.062299768257799405,
+      "train_accuracy": 0.976709241172051,
+      "valid_loss": 0.10866845186749195,
+      "valid_accuracy": 0.9683257918552036
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.03904687721346268,
+      "train_accuracy": 0.987603305785124,
+      "valid_loss": 0.16809572178314175,
+      "valid_accuracy": 0.9592760180995475
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.021775484266309566,
+      "train_accuracy": 0.9924868519909842,
+      "valid_loss": 0.1541483461882127,
+      "valid_accuracy": 0.9570135746606335
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.021008733979403234,
+      "train_accuracy": 0.9932381667918858,
+      "valid_loss": 0.15004249002333578,
+      "valid_accuracy": 0.9638009049773756
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.027146023067706603,
+      "train_accuracy": 0.9913598797896318,
+      "valid_loss": 0.14752991372659882,
+      "valid_accuracy": 0.9570135746606335
+    }
+  ],
+  "class_to_idx": {
+    "bird": 0,
+    "drone": 1
+  }
+}
