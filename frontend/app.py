@@ -5,7 +5,7 @@ import plotly.graph_objects as go
 import plotly.express as px
 import pandas as pd
 st.set_page_config(page_title="AERIAL INTEL | Vision Command",page_icon="🛰️",layout="wide",initial_sidebar_state="expanded")
-API=st.sidebar.text_input("Backend endpoint","http://127.0.0.1:8000").rstrip("/")
+API=st.sidebar.text_input("Backend endpoint","https://aerial-intel-suite.onrender.com").rstrip("/")
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{--bg:#07111e;--panel:#0d1b2b;--line:#20344a;--cyan:#54e3df;--muted:#91a6bb}
